@@ -50,7 +50,7 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  _showInput(namaController, placeholder, isPassword) {
+  TextField _showInput(namaController, placeholder, isPassword) {
     return TextField(
       controller: namaController,
       obscureText: isPassword,
@@ -60,7 +60,7 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 
-  _showDialog(pesan, alamat) {
+  Future<dynamic> _showDialog(pesan, alamat) {
     return showDialog(
       context: context,
       builder: (BuildContext context) {
